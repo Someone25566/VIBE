@@ -1,0 +1,7 @@
+<resources>
+    <string name="notif_channel">VIBE playback</string>
+    <string name="widget_idle">Tap to open VIBE</string>
+    <string name="widget_desc">Now playing with quick controls</string>
+    <string name="widget_small_desc">Cover with play / pause</string>
+    <string name="widget_fav_desc">Your favorites, one tap to play</string>
+</resources>

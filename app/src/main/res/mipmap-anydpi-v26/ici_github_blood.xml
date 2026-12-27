@@ -1,0 +1,5 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/icb_github_blood" />
+    <foreground android:drawable="@drawable/icf_github_blood" />
+    <monochrome android:drawable="@drawable/ic_launcher_mono" />
+</adaptive-icon>
